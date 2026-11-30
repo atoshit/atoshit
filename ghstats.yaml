@@ -1,0 +1,8 @@
+version: 1
+
+render:
+  layout: wide
+  blocks:
+    - stats: [totals, distribution]
+    - languages: [bars, iso, cells, treemap, shift, terminal]
+    - history: [views, clones]
