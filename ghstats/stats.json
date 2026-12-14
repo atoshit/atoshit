@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T17:41:04.509350734Z",
-  "collected_at": "2026-12-13T17:40:58.248974189Z",
+  "generated_at": "2026-12-14T19:13:02.208482372Z",
+  "collected_at": "2026-12-14T19:12:56.168122091Z",
   "login": "atoshit",
   "totals": {
     "repos": 12,
@@ -140,28 +140,28 @@
     },
     {
       "channel": "clones",
-      "count": 1679,
+      "count": 1672,
       "window": "last_14_days",
       "reliability": "partial",
       "note": "summed across repositories; unique visitors are not summed; some repositories have no traffic data"
     },
     {
       "channel": "clones",
-      "count": 1707,
+      "count": 1745,
       "window": "since:2026-11-15",
       "reliability": "partial",
       "note": "some repositories have no traffic data"
     },
     {
       "channel": "views",
-      "count": 96,
+      "count": 68,
       "window": "last_14_days",
       "reliability": "partial",
       "note": "summed across repositories; unique visitors are not summed; some repositories have no traffic data"
     },
     {
       "channel": "views",
-      "count": 544,
+      "count": 558,
       "window": "since:2026-11-15",
       "reliability": "partial",
       "note": "some repositories have no traffic data"
@@ -178,10 +178,6 @@
     {
       "channel": "clones",
       "weeks": [
-        {
-          "start": "2026-06-15",
-          "count": 0
-        },
         {
           "start": "2026-06-22",
           "count": 0
@@ -280,14 +276,14 @@
         },
         {
           "start": "2026-12-07",
-          "count": 100
+          "count": 138
+        },
+        {
+          "start": "2026-12-14",
+          "count": 0
         }
       ],
       "days": [
-        {
-          "day": "2026-11-16",
-          "count": 0
-        },
         {
           "day": "2026-11-17",
           "count": 7
@@ -390,10 +386,14 @@
         },
         {
           "day": "2026-12-12",
-          "count": 0
+          "count": 25
         },
         {
           "day": "2026-12-13",
+          "count": 13
+        },
+        {
+          "day": "2026-12-14",
           "count": 0
         }
       ]
@@ -401,10 +401,6 @@
     {
       "channel": "views",
       "weeks": [
-        {
-          "start": "2026-06-15",
-          "count": 0
-        },
         {
           "start": "2026-06-22",
           "count": 0
@@ -503,14 +499,14 @@
         },
         {
           "start": "2026-12-07",
-          "count": 24
+          "count": 38
+        },
+        {
+          "start": "2026-12-14",
+          "count": 0
         }
       ],
       "days": [
-        {
-          "day": "2026-11-16",
-          "count": 1
-        },
         {
           "day": "2026-11-17",
           "count": 53
@@ -613,10 +609,14 @@
         },
         {
           "day": "2026-12-12",
-          "count": 0
+          "count": 4
         },
         {
           "day": "2026-12-13",
+          "count": 10
+        },
+        {
+          "day": "2026-12-14",
           "count": 0
         }
       ]
