@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T14:22:33.859010353Z",
-  "collected_at": "2026-12-16T14:22:27.523246304Z",
+  "generated_at": "2026-12-17T09:48:56.982018374Z",
+  "collected_at": "2026-12-17T09:48:50.879583282Z",
   "login": "atoshit",
   "totals": {
     "repos": 12,
@@ -140,21 +140,21 @@
     },
     {
       "channel": "clones",
-      "count": 1672,
+      "count": 1697,
       "window": "last_14_days",
       "reliability": "partial",
       "note": "summed across repositories; unique visitors are not summed; some repositories have no traffic data"
     },
     {
       "channel": "clones",
-      "count": 1772,
+      "count": 1810,
       "window": "since:2026-11-15",
       "reliability": "partial",
       "note": "some repositories have no traffic data"
     },
     {
       "channel": "views",
-      "count": 60,
+      "count": 59,
       "window": "last_14_days",
       "reliability": "partial",
       "note": "summed across repositories; unique visitors are not summed; some repositories have no traffic data"
@@ -280,14 +280,10 @@
         },
         {
           "start": "2026-12-14",
-          "count": 27
+          "count": 65
         }
       ],
       "days": [
-        {
-          "day": "2026-11-19",
-          "count": 1
-        },
         {
           "day": "2026-11-20",
           "count": 3
@@ -394,6 +390,10 @@
         },
         {
           "day": "2026-12-16",
+          "count": 38
+        },
+        {
+          "day": "2026-12-17",
           "count": 0
         }
       ]
@@ -508,10 +508,6 @@
       ],
       "days": [
         {
-          "day": "2026-11-19",
-          "count": 26
-        },
-        {
           "day": "2026-11-20",
           "count": 1
         },
@@ -617,6 +613,10 @@
         },
         {
           "day": "2026-12-16",
+          "count": 0
+        },
+        {
+          "day": "2026-12-17",
           "count": 0
         }
       ]
