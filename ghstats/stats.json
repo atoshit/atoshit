@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T09:12:45.369934611Z",
-  "collected_at": "2026-12-19T09:12:39.983031783Z",
+  "generated_at": "2026-12-20T09:21:59.370022061Z",
+  "collected_at": "2026-12-20T09:21:53.530340478Z",
   "login": "atoshit",
   "totals": {
     "repos": 12,
@@ -140,28 +140,28 @@
     },
     {
       "channel": "clones",
-      "count": 848,
+      "count": 261,
       "window": "last_14_days",
       "reliability": "partial",
       "note": "summed across repositories; unique visitors are not summed; some repositories have no traffic data"
     },
     {
       "channel": "clones",
-      "count": 1846,
+      "count": 1868,
       "window": "since:2026-11-15",
       "reliability": "partial",
       "note": "some repositories have no traffic data"
     },
     {
       "channel": "views",
-      "count": 45,
+      "count": 48,
       "window": "last_14_days",
       "reliability": "partial",
       "note": "summed across repositories; unique visitors are not summed; some repositories have no traffic data"
     },
     {
       "channel": "views",
-      "count": 564,
+      "count": 568,
       "window": "since:2026-11-15",
       "reliability": "partial",
       "note": "some repositories have no traffic data"
@@ -280,14 +280,10 @@
         },
         {
           "start": "2026-12-14",
-          "count": 101
+          "count": 123
         }
       ],
       "days": [
-        {
-          "day": "2026-11-22",
-          "count": 1
-        },
         {
           "day": "2026-11-23",
           "count": 0
@@ -394,6 +390,10 @@
         },
         {
           "day": "2026-12-19",
+          "count": 22
+        },
+        {
+          "day": "2026-12-20",
           "count": 0
         }
       ]
@@ -503,14 +503,10 @@
         },
         {
           "start": "2026-12-14",
-          "count": 6
+          "count": 10
         }
       ],
       "days": [
-        {
-          "day": "2026-11-22",
-          "count": 2
-        },
         {
           "day": "2026-11-23",
           "count": 0
@@ -617,6 +613,10 @@
         },
         {
           "day": "2026-12-19",
+          "count": 4
+        },
+        {
+          "day": "2026-12-20",
           "count": 0
         }
       ]
